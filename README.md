@@ -38,7 +38,9 @@ Handastic is more than just an online store; it’s a ecosystem for handmade pro
 
 - User & Role Management: Orchestrating permissions between Admins, Vendors, and Customers using JWT and Role-based authorization.
 
-### 🛠️ Technology Stack
+---
+
+## 🛠️ Technology Stack
 
 - Backend (Web API)
 - Framework: ASP.NET Core Web API
